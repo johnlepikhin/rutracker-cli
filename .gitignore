@@ -1,0 +1,12 @@
+/target
+
+# Runtime artefacts and editor scratch
+*.log
+*.swp
+*.swo
+*.bak
+*.orig
+*~
+
+# Local stray files (e.g. less buffers, PostScript dumps)
+/re
